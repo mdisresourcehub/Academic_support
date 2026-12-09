@@ -1,2 +1,2 @@
 # Academic_support
-Miscellaneous items.
+@Management Development Institute of Singapore (MDIS)
